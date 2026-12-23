@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Christmas Tree</title>
+
+    <style>
+        body {
+            background: #071b2e;
+            text-align: center;
+            color: white;
+            font-family: Arial;
+        }
+
+        h1 {
+            color: gold;
+            margin-top: 30px;
+        }
+
+        .tree {
+            position: relative;
+            width: 0;
+            height: 0;
+            border-left: 130px solid transparent;
+            border-right: 130px solid transparent;
+            border-bottom: 220px solid green;
+            margin: 50px auto 0;
+        }
+
+        .tree::before {
+            content: "";
+            position: absolute;
+            top: 80px;
+            left: -100px;
+            border-left: 100px solid transparent;
+            border-right: 100px solid transparent;
+            border-bottom: 170px solid #159447;
+        }
+
+        .tree::after {
+            content: "";
+            position: absolute;
+            top: 160px;
+            left: -70px;
+            border-left: 70px solid transparent;
+            border-right: 70px solid transparent;
+            border-bottom: 120px solid #20b45a;
+        }
+
+        .star {
+            color: gold;
+            font-size: 50px;
+            position: relative;
+            top: -300px;
+        }
+
+        .trunk {
+            background: brown;
+            width: 45px;
+            height: 65px;
+            margin: -300px auto 0;
+        }
+
+        .lights {
+            font-size: 25px;
+            margin-top: 35px;
+        }
+
+        .gifts {
+            font-size: 35px;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Merry Christmas!</h1>
+    <h2>Happy New Year!</h2>
+    <h3> Happy brithday our lord Jesuschrist </h3>
+
+    <div class="tree"></div>
+
+    <div class="star">★</div>
+
+    <div class="trunk"></div>
+
+    <div class="lights">
+        🔴 🟡 🔵 🟣 🔴
+    </div>
+
+    <div class="gifts">
+        🎁 🎄 🎁
+    </div>
+
+    </body>
+</html>
